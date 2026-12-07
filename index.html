@@ -2,564 +2,675 @@
 <html lang="en">
 
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Md. Ashraful Islam is a PhD student at the Faculty of Information Technology, Monash University, working on multi-turn coding agents and code generation with large language models.">
+  <meta name="author" content="Md. Ashraful Islam">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15120f" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Md. Ashraful Islam">
+  <meta property="og:description"
+    content="PhD student at Monash University working on multi-turn coding agents and code generation with large language models.">
+  <meta property="og:image" content="https://md-ashraful-pramanik.github.io/img/mdashraful.jpg">
 
   <title>Md. Ashraful Islam</title>
 
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a94f2c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3EAI%3C/text%3E%3C/svg%3E">
 
-  <!-- Custom fonts for this template -->
-  <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+  <!-- Set the theme before first paint so the page does not flash -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (e) { }
+    })();
+  </script>
 
-  <!-- Custom styles for this template -->
-  <link href="css/resume.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
 
+  <link href="css/style.css" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QBZ496NH37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-QBZ496NH37');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md. Ashraful Islam",
+    "jobTitle": "PhD Student",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Monash University"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Bangladesh University of Engineering and Technology"
+    },
+    "url": "https://md-ashraful-pramanik.github.io/",
+    "sameAs": [
+      "https://scholar.google.com/citations?hl=en&user=d-c4KOgAAAAJ",
+      "https://github.com/Md-Ashraful-Pramanik"
+    ]
+  }
+  </script>
 </head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QBZ496NH37"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-QBZ496NH37');
-</script>
 
 <body id="page-top">
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top">
-      <span class="d-block d-lg-none">Md. Ashraful Islam</span>
-      <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/mdashraful.jpg" alt="">
-      </span>
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">About</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#interests">Research Interests</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#publications">Publications</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#services">Professional Services</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#courses">Teaching Experience</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#awards">Awards</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#contact">Contact</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
+  <div class="layout">
 
-  <div class="container-fluid p-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
-      <div class="w-100">
-        <h2 class="mb-0">
-          <span class="text-primary">
-            Md. Ashraful Islam
-          </span>
-        </h2>
-        <div class="subheading mb-5">
-          Dhaka, Bangladesh
-        </div>
-        <p class="lead mb-5">
-          I am a PhD student at <a href="http://monash.edu/it" target="_blank">Faculty of Information Technology</a>, <a href="https://www.monash.edu/" target="_blank">Monash University</a> (since Dec 2025) and currently on leave from my position as
-          Assistant Professor in the Department of <a href="https://cse.buet.ac.bd" target="_blank">Computer Science and
-            Engineering (CSE)</a> at <a href="https://buet.ac.bd" target="_blank">Bangladesh University of Engineering
-            and Technology (BUET)</a>. I completed my M.Sc. in Computer Science and Engineering at BUET (CGPA 3.92/4.00,
-          WAM 98.24%), and previously earned my B.Sc. in CSE from BUET (CGPA 3.98/4.00, WAM 98.32%) with second position
-          in the department. My research interests include Code Generation using Large Language Models, Natural Language
-          Processing, Machine Learning, Artificial Intelligence, and Artificial General Intelligence.
+    <aside class="sidebar">
+      <div class="identity">
+        <img class="avatar" src="img/mdashraful.jpg" alt="Portrait of Md. Ashraful Islam" width="360" height="400">
+        <h1 class="name">Md. Ashraful Islam</h1>
+        <p class="role">PhD Student, Faculty of Information Technology, Monash University</p>
+        <p class="place">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z" />
+            <circle cx="12" cy="9.5" r="2.5" />
+          </svg>
+          Melbourne, Australia
         </p>
       </div>
-    </section>
 
-    
-    <hr class="m-0">
-
-    
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="interests">
-      <div class="w-100">
-
-        <h3 class="mb-5">Research Interests</h3>
+      <nav class="site-nav" aria-label="Sections">
         <ul>
-          <li>Code Generation using Large Language Models</li>
-          <li>Natural Language Processing</li>
-          <li>Artificial General Intelligence</li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#interests">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#courses">Teaching</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
+      </nav>
 
+      <div class="sidebar-foot">
+        <a class="icon-btn" href="mailto:md.islam5@monash.edu" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3.5 7 8.5 6 8.5-6" />
+          </svg>
+        </a>
+        <a class="icon-btn" href="https://scholar.google.com/citations?hl=en&user=d-c4KOgAAAAJ" target="_blank"
+          rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M2.5 9.5 12 4l9.5 5.5L12 15 2.5 9.5z" />
+            <path d="M6.5 12v4.5c1.5 1.4 3.4 2 5.5 2s4-.6 5.5-2V12" />
+            <path d="M21.5 9.5v5" />
+          </svg>
+        </a>
+        <a class="icon-btn" href="https://github.com/Md-Ashraful-Pramanik" target="_blank" rel="noopener"
+          aria-label="GitHub" title="GitHub">
+          <svg class="fill" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z" />
+          </svg>
+        </a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme"
+          title="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
+          </svg>
+        </button>
       </div>
-    </section>
-    
-    <hr class="m-0">
+    </aside>
 
-    <section id="publications" class="resume-section p-3 p-lg-5 d-flex align-items-center">
-      <div class="w-100">
-        <h3 class="mb-5">
-          Publications
-        </h3>
-        <h5>
-          <a href="https://scholar.google.com/citations?hl=en&user=d-c4KOgAAAAJ">
-            [Google Scholar]
-          </a>
-        </h5>
+    <main id="content">
 
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-
-            <p>
-              <span><b>MapCoder: Multi-Agent Code Generation for Competitive Problem Solving</b></span>
-              <br>
-              <span><b>Md. Ashraful Islam</b>, Mohammed Eunus Ali, Md Rizwan Parvez</span>
-              <br>
-              <span><i>In <b>ACL 2024 Main Conference</b> [<a href="https://aclanthology.org/2024.acl-long.269.pdf"
-                    target="_blank">Paper Link</a>] [<a href="https://github.com/Md-Ashraful-Pramanik/MapCoder"
-                    target="_blank">Code</a>]</i></span>
-            </p>
-
-            <p>
-              <span><b>CODESIM: Multi-Agent Code Generation and Problem Solving through Simulation-Driven Planning and Debugging</b></span>
-              <br>
-              <span><b>Md. Ashraful Islam</b>, Mohammed Eunus Ali, Md Rizwan Parvez</span>
-              <br>
-              <span>
-                <i>In <b>NAACL 2025 Findings</b> 
-                  [<a href="https://aclanthology.org/2025.findings-naacl.285/"
-                    target="_blank">Paper Link</a>] [<a href="https://github.com/kagnlp/CodeGenerator"
-                    target="_blank">Code</a>]
-                </i>
-              </span>
-            </p>
-
-            <p>
-              <span><b> Automatic High-Level Test Case Generation using Large Language Models</b></span>
-              <br>
-              <span>Navid Bin Hasan, <b>Md. Ashraful Islam</b>, Junaed Younus Khan, Sanjida Senjik, Anindya Iqbal</span>
-              <br>
-              <span>
-                <i>In <b>MSR 2025 Technical Track</b> 
-                  [<a href="https://arxiv.org/pdf/2503.17998"
-                    target="_blank">Paper Link</a>] 
-                    [<a href="https://github.com/navidh86/usecase-to-testcase"
-                    target="_blank">Code</a>]
-                </i>
-              </span>
-            </p>
-
-            <p>
-              <span><b>Similar Region Search using LLMs on Spatial Feature Space</b></span>
-              <br>
-              <span>Al-Amin Sany, Mohaiminul Islam, Tanzima Hashem, <b>Md. Ashraful Islam</b>, Mohammed Eunus Ali</span>
-              <br>
-              <span>
-                <i>
-                  In <b>EACL 2026 Findings</b>
-                  [<a href="https://aclanthology.org/2026.findings-eacl.201/" target="_blank">Paper Link</a>] 
-                  [<a href="https://github.com/Saaany/LLM4SRS" target="_blank">Code</a>]
-                </i>
-              </span>
-            </p>
-
-            <p>
-              <span><b>A survey on deep learning based Point-of-Interest (POI) recommendations</b></span>
-              <br>
-              <span><b>Md. Ashraful Islam</b>, Mir Mahathir Mohammad, Sarkar Snigdha Sarathi Das, Mohammed Eunus
-                Ali</span>
-              <br>
-              <span><i>In <b>Neurocomputing 2022</b>, Journal of Elsevier. [<a
-                    href="https://www.sciencedirect.com/science/article/abs/pii/S0925231221016106?via%3Dihub="
-                    target="_blank">Paper Link</a>]</i></span>
-            </p>
-
-            <!-- <p>
-              <span><b>Soft-Touch or Hard-Touch: Quantifying Touches through A New System Focusing on A Pool Touchpad
-                  Intended for Measuring Timing of Swimmers</b></span>
-              <br>
-              <span>Adnan Quaium, <b>Md. Ashraful Islam</b>, M Sohel Rahman, ABM Alim Al Islam</span>
-              <br>
-              <span><i>In <b>2023 10 th International Conference on Networking</b>, Systems and Security (NSysS) [<a
-                    href="https://dl.acm.org/doi/10.1145/3629188.3629194" target="_blank">Paper Link</a>]</i></span>
-            </p> -->
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="experience">
-      <div class="w-100">
-        <h3 class="mb-5">Experience</h3>
-
-        <!-- <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h5 class="mb-0">PhD Student</h5>
-            <h6 class="mb-3">
-              Faculty of Information Technology, Monash University
-            </h6>
-            <p>
-              Currently pursuing PhD studies at <a href="http://monash.edu/it" target="_blank">Faculty of Information Technology</a>, <a href="https://www.monash.edu/" target="_blank">Monash University</a>.
-            </p>
-          </div>
-
-          <div class="resume-date text-md-right">
-            <span>Dec 2025 - Present</span>
-          </div>
-        </div> -->
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h5 class="mb-0">Assistant Professor</h5>
-            <h6 class="mb-3">Department of CSE, BUET</h6>
-            <p>
-              Worked as an <a href="https://cse.buet.ac.bd/faculty/faculty_detail/mdashraful"
-                target="_blank">Assistant Professor</a> at the
-              Department of <a href="https://cse.buet.ac.bd" target="_blank">Computer Science and Engineering (CSE)</a>,
-              <a href="https://buet.ac.bd" target="_blank">Bangladesh University
-                of Engineering and Technology (BUET)</a>.
-            </p>
-          </div>
-
-          <div class="resume-date text-md-right">
-            <span>Apr 2025 - Dec 2025</span>
-            <br>
-            <span><i>(On Leave Now)</i></span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h5 class="mb-0">Lecturer</h5>
-            <h6 class="mb-3">Department of CSE, BUET</h6>
-            <p>
-              Worked as a <a href="https://cse.buet.ac.bd/faculty/faculty_detail/mdashraful"
-                target="_blank">Lecturer</a> at the
-              Department of <a href="https://cse.buet.ac.bd" target="_blank">Computer Science and Engineering (CSE)</a>,
-              <a href="https://buet.ac.bd" target="_blank">Bangladesh University
-                of Engineering and Technology (BUET)</a>.
-            </p>
-          </div>
-
-          <div class="resume-date text-md-right">
-            <span>Nov 2022 - Apr 2025</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h5 class="mb-0">Research Assistant</h5>
-            <h6 class="mb-3">Qatar Computing Research Institute (QCRI)</h6>
-            <p>
-              Worked as a part-time remote research assistant at the 
-              <a href="https://www.hbku.edu.qa/en/qcri" target="_blank">Qatar Computing Research Institute (QCRI)</a>.
-            </p>
-          </div>
-
-          <div class="resume-date text-md-right">
-            <span>Aug 2024 - Feb 2025</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h5 class="mb-0">Part-time Lecturer</h5>
-            <h6 class="mb-3">Department of CSE, BUET</h6>
-            <p>
-              Worked as a part-time Lecturer at the
-              Department of <a href="https://cse.buet.ac.bd" target="_blank">Computer Science and Engineering (CSE)</a>,
-              <a href="https://buet.ac.bd" target="_blank">Bangladesh University
-                of Engineering and Technology (BUET)</a>.
-            </p>
-          </div>
-
-          <div class="resume-date text-md-right">
-            <span>Aug 2022 - Oct 2022</span>
-          </div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h5 class="mb-0">Research Assistant</h5>
-            <h6 class="mb-3">Department of CSE, UIU</h6>
-            <p>
-              Served as a full-time Research Assistant on the Diabetes Research Project at <a
-                href="https://www.uiu.ac.bd/" target="_blank">United International University (UIU)</a>.
-            </p>
-          </div>
-
-          <div class="resume-date text-md-right">
-            <span>May 2022 - Aug 2022</span>
-          </div>
-        </div>
-      </div>
-
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
-      <div class="w-100">
-        <h3 class="mb-5">Education</h3>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <h5>Doctor of Philosophy <span class="normal-case">(PhD)</span></h5>
-            <p>
-              <span><strong>Faculty:</strong> Faculty of Information Technology</span><br>
-              <span><strong>University:</strong> Monash University</span><br>
-              <span><strong>Status:</strong> Ongoing</span><br>
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span>Dec 2025 - Present</span>
-          </div>
-        </div>
-        <br>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <h5>Master of Science <span class="normal-case">(MSc in Engineering)</span></h5>
-            <p>
-              <span><strong>Department:</strong> Computer Science and Engineering (CSE)</span><br>
-              <span><strong>University:</strong> Bangladesh University of Engineering and Technology (BUET)</span><br>
-              <span><strong>CGPA:</strong> <i>3.92/4.00</i></span><br>
-              <span><strong>WAM:</strong> <i>98.24%</i></span><br>
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span>Jun 2022 - Jan 2025</span>
-          </div>
-        </div>
-        <br>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <h5>Bachelor of Science <span class="normal-case">(BSc in Engineering)</span></h5>
-            <p>
-              <span><strong>Department:</strong> Computer Science and Engineering (CSE)</span><br>
-              <span><strong>University:</strong> Bangladesh University of Engineering and Technology (BUET)</span><br>
-              <span><strong>CGPA:</strong> <i>3.98/4.00</i></span><br>
-              <span><strong>WAM:</strong> <i>98.32%</i></span><br>
-              <span><i>Ranked Second Position out of 120 in the CSE Department</i></span><br>
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span>Feb 2017 - May 2022</span>
-          </div>
-        </div>
-        <br>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <h5>Higher Secondary Certificate <span class="normal-case">(HSC)</span></h5>
-
-            <p>
-              <span><strong>Group:</strong> Science</span><br>
-              <span><strong>College:</strong> Govt. Azizul Haque College, Bogura, Bangladesh</span><br>
-              <span><strong>GPA:</strong> <i>5.00/5.00</i></span><br>
-              <span><strong>WAM:</strong> <i>100.00%</i></span><br>
-              <span><i>Ranked 26<sup>th</sup> position out of 80,000+ students</i></span><br>
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span>May 2014 - Dec 2016</span>
-          </div>
-        </div>
-        <br>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <h5>Secondary School Certificate <span class="normal-case">(SSC)</span></h5>
-
-            <p>
-              <span><strong>Group:</strong> Science</span><br>
-              <span><strong>School:</strong> Karatoa Multimedia School and College, Bogura, Bangladesh</span><br>
-              <span><strong>GPA:</strong> <i>5.00/5.00</i></span><br>
-              <span><strong>WAM:</strong> <i>100.00%</i></span><br>
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span>Jan 2012 - April 2014</span>
-          </div>
-        </div>
-        <br>
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="services">
-      <div class="w-100">
-        <h3 class="mb-5">Professional Services [Selected]</h3>
-          <ul>
-            <li>
-              <b>Consultation Roles</b>
-              <ul>
-                <li>Contributed to the development of mission-critical components for the Integrated Educational Information Management System (IEIMS) project of the Ministry of Education, Bangladesh as part of the CSE, BUET team (2022 - 2025).</li>
-                <li>Participated as a member of the CSE, BUET team for XI College Admission Processes in 2023, 2024, and 2025.</li>
-                <li>Participated as a member of the CSE, BUET team for Medical Admission Processing in 2024 and 2025.</li>
-                <li>Served as a team member of the CSE, BUET for the Nursing Admission Processing in 2023, 2024, and 2025.</li>
-                <li>Worked as a team member in the CSE, BUET group for the BSMMU Employee Recruitment Test 2023.</li>
-                <li>Involved as a member of the CSE, BUET team for conducting the Admission Test of the proposed Dhaka Central University in 2025.</li>
-                <li>Contributed as a team member in the CSE, BUET group for Admission Tests of UGC, DMTCL, and Homeopathy programs in 2025.</li>
-                <li>Involved in quantifying touch interactions on a touchpad intended to measure the timing of swimmers, as part of the CSE, BUET team. [<a href="https://dl.acm.org/doi/10.1145/3629188.3629194" target="_blank">Link</a>]</li></li>
-                <li>Collaborated on the creation of learning materials for Python Programming as a member of the CSE, BUET team. [<a href="https://www.skilldevbd.com/#" target="_blank">Link</a>]</li>
-              </ul>
-            </li>
-            <li>
-              <b>Reviewer</b> for WISE 2023: 24th International Conference on Web Information Systems Engineering, Melbourne, Australia
-            </li>
-            <li>
-              <b>Coach</b> for BUET teams participating in the International Collegiate Programming Contest (2022, 2023, 2024).
-            </li>
-            <li>
-              <b>Upwork:</b> Completed around 52 projects.
-            </li>
-          </ul>
-
-      </div>
-    </section>
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="courses">
-      <div class="w-100">
-        <h3 class="mb-5">Teaching Experience [Selected]</h3>
-          <ul>
-            <li>
-              Courses at the Department of CSE, BUET
-              <ul>
-                <li><b>CSE 451:</b> Computer Networks</li>
-                <li><b>CSE 452:</b> Computer Networks Lab</li>
-                <li><b>CSE 101:</b> Structured Programming</li>
-                <li><b>CSE 102:</b> Structured Programming Lab</li>
-                <li><b>CSE 322:</b> Computer Networks Lab</li>
-                <li><b>CSE 406:</b> Computer Security Lab</li>
-                <li><b>CSE 216:</b> Database Lab</li>
-                <li><b>CSE 208:</b> Data Structures and Algorithms II Lab</li>
-                <li><b>CSE 308:</b> Software Engineering Lab</li>
-                <li><b>CSE 408:</b> Software Development Lab</li>
-                <li><b>CSE 108:</b> Object-Oriented Programming Lab</li>
-                <li><b>CSE 109:</b> Computer Programming</li>
-              </ul>
-            </li>
-            <li>
-              Training Courses at Bangladesh-Korea Information Access Center, Department of CSE, BUET
-              <ul>
-                <li>Generative AI</li>
-                <li>Introduction to Machine Learning with Python</li>
-                <li>Introduction to Python</li>
-                <li>Python Bootcamp for Beginners</li>
-                <li>Python for Beginners</li>
-                <li>Oracle Database Management and Administration</li>
-                <li>MS SQL Server Database Management and Administration</li>
-              </ul>
-            </li>
-          </ul>
-
-      </div>
-    </section>
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="skills">
-      <div class="w-100">
-        <h3 class="mb-5">Skills</h3>
-
-        <div class="subheading mb-3"></div>
-        <ul>
-          <li>
-            <strong>Programming Languages:</strong> Python, C, C++, Java, HTML, CSS, LaTeX, SQL, Javascript, Assembly,
-            PHP, C#.
-          </li>
-          <li>
-            <strong>Deep Learning Frameworks:</strong> PyTorch, Keras, TensorFlow.
-          </li>
-          <li>
-            <strong>Database:</strong> Oracle, MySQL, PostgreSQL, MS SQL Server, MongoDB.
-          </li>
-          <li>
-            <strong>Embedded Systems:</strong> Arduino, ESP, ATMega32 and Different Micro-controllers and Networking
-            chips.
-          </li>
-
-          <li>
-            <strong>Communication Skills:</strong> Bangla, English.
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="awards">
-      <div class="w-100">
-        <h3 class="mb-5">Honors and Awards</h3>
-        <ul>
-          <li><b>University Award:</b> Academic Excellence (2017-2020)</li>
-          <li><b>Dean's List:</b> Academic Excellence Award at all levels</li>
-          <li><b>BUET Entrance Exam 2016:</b> Third Place among 12,000+ candidates</li>
-          <li><b>Rajshahi Education Board H.S.C.:</b> Ranked 26<sup>th</sup> among 80,000+ candidates</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="contact">
-      <div class="w-100">
-        <h3 class="mb-5">Contact</h3>
+      <section id="about" aria-labelledby="about-title">
+        <h2 class="section-title" id="about-title">About</h2>
+        <p class="lead">
+          I am a PhD student at the <a href="http://monash.edu/it" target="_blank" rel="noopener">Faculty of
+            Information Technology</a>, <a href="https://www.monash.edu/" target="_blank" rel="noopener">Monash
+            University</a> (since Dec 2025), where my research focuses on improving the performance of multi-turn
+          coding agents.
+        </p>
         <p>
-          <span>Feel free to contact me for any queries or collaborations.</span><br>
-          <!-- <span><b>Address:</b> Room 415, ECE Building, West Polashi, BUET, Dhaka, Bangladesh</span><br> -->
-          <span><b>Email:</b> md.islam5@monash.edu, mdashrafulpramanic@gmail.com, mdashraful@cse.buet.ac.bd</span><br>
-          <!-- <span><b>Phone Number:</b> +8801521404214</span><br> -->
-          <span>
-            <!-- <b>Web Links:</b> [<a href="https://cse.buet.ac.bd/faculty/faculty_detail/mdashraful" target="_blank">Official Website</a>]          -->
-            [<a href="https://scholar.google.com/citations?hl=en&user=d-c4KOgAAAAJ" target="_blank">Google Scholar</a>]
-            [<a href="https://github.com/Md-Ashraful-Pramanik" target="_blank">GitHub</a>]
-          </span> 
+          I am currently on leave from my position as Assistant Professor in the Department of
+          <a href="https://cse.buet.ac.bd" target="_blank" rel="noopener">Computer Science and Engineering (CSE)</a>
+          at <a href="https://buet.ac.bd" target="_blank" rel="noopener">Bangladesh University of Engineering and
+            Technology (BUET)</a>. I completed my M.Sc. in Computer Science and Engineering at BUET (CGPA 3.92/4.00,
+          WAM 98.24%), and previously earned my B.Sc. in CSE from BUET (CGPA 3.98/4.00, WAM 98.32%) with second
+          position in the department.
         </p>
-      </div>
-    </section>
+        <p>
+          My research interests include Code Generation using Large Language Models, Natural Language Processing,
+          Machine Learning, Artificial Intelligence, and Artificial General Intelligence.
+        </p>
+      </section>
 
+      <section id="interests" aria-labelledby="interests-title">
+        <h2 class="section-title" id="interests-title">Research Interests</h2>
+        <ul class="interest-grid">
+          <li>
+            <span class="interest-num">01</span>
+            <span>Code Generation using Large Language Models</span>
+          </li>
+          <li>
+            <span class="interest-num">02</span>
+            <span>Multi-Turn Coding Agents</span>
+          </li>
+          <li>
+            <span class="interest-num">03</span>
+            <span>Natural Language Processing</span>
+          </li>
+          <li>
+            <span class="interest-num">04</span>
+            <span>Artificial General Intelligence</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-title">
+        <div class="section-head">
+          <h2 class="section-title" id="publications-title">Publications</h2>
+          <a class="more-link" href="https://scholar.google.com/citations?hl=en&user=d-c4KOgAAAAJ" target="_blank"
+            rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <ol class="pub-list">
+          <li class="pub">
+            <p class="pub-venue">ACL 2024 <span>Main Conference</span></p>
+            <h3 class="pub-title">MapCoder: Multi-Agent Code Generation for Competitive Problem Solving</h3>
+            <p class="pub-authors"><b>Md. Ashraful Islam</b>, Mohammed Eunus Ali, Md Rizwan Parvez</p>
+            <p class="pub-links">
+              <a href="https://aclanthology.org/2024.acl-long.269.pdf" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/Md-Ashraful-Pramanik/MapCoder" target="_blank" rel="noopener">Code</a>
+            </p>
+          </li>
+
+          <li class="pub">
+            <p class="pub-venue">NAACL 2025 <span>Findings</span></p>
+            <h3 class="pub-title">CODESIM: Multi-Agent Code Generation and Problem Solving through Simulation-Driven
+              Planning and Debugging</h3>
+            <p class="pub-authors"><b>Md. Ashraful Islam</b>, Mohammed Eunus Ali, Md Rizwan Parvez</p>
+            <p class="pub-links">
+              <a href="https://aclanthology.org/2025.findings-naacl.285/" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/kagnlp/CodeGenerator" target="_blank" rel="noopener">Code</a>
+            </p>
+          </li>
+
+          <li class="pub">
+            <p class="pub-venue">MSR 2025 <span>Technical Track</span></p>
+            <h3 class="pub-title">Automatic High-Level Test Case Generation using Large Language Models</h3>
+            <p class="pub-authors">Navid Bin Hasan, <b>Md. Ashraful Islam</b>, Junaed Younus Khan, Sanjida Senjik,
+              Anindya Iqbal</p>
+            <p class="pub-links">
+              <a href="https://arxiv.org/pdf/2503.17998" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/navidh86/usecase-to-testcase" target="_blank" rel="noopener">Code</a>
+            </p>
+          </li>
+
+          <li class="pub">
+            <p class="pub-venue">EACL 2026 <span>Findings</span></p>
+            <h3 class="pub-title">Similar Region Search using LLMs on Spatial Feature Space</h3>
+            <p class="pub-authors">Al-Amin Sany, Mohaiminul Islam, Tanzima Hashem, <b>Md. Ashraful Islam</b>, Mohammed
+              Eunus Ali</p>
+            <p class="pub-links">
+              <a href="https://aclanthology.org/2026.findings-eacl.201/" target="_blank" rel="noopener">Paper</a>
+              <a href="https://github.com/Saaany/LLM4SRS" target="_blank" rel="noopener">Code</a>
+            </p>
+          </li>
+
+          <li class="pub">
+            <p class="pub-venue">Neurocomputing 2022 <span>Elsevier Journal</span></p>
+            <h3 class="pub-title">A survey on deep learning based Point-of-Interest (POI) recommendations</h3>
+            <p class="pub-authors"><b>Md. Ashraful Islam</b>, Mir Mahathir Mohammad, Sarkar Snigdha Sarathi Das,
+              Mohammed Eunus Ali</p>
+            <p class="pub-links">
+              <a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231221016106?via%3Dihub="
+                target="_blank" rel="noopener">Paper</a>
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 class="section-title" id="experience-title">Experience</h2>
+
+        <ol class="timeline">
+          <li class="entry">
+            <p class="entry-date">Nov 2026 – Dec 2026</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Associate Software Developer</h3>
+              <p class="entry-org">Faculty of Information Technology, Monash University</p>
+              <p>
+                Casual appointment under Dr Mohammed Eunus Ali at the
+                <a href="http://monash.edu/it" target="_blank" rel="noopener">Faculty of Information Technology</a>,
+                <a href="https://www.monash.edu/" target="_blank" rel="noopener">Monash University</a>, delivering
+                assigned software development tasks to agreed deadlines.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Aug 2026 – Oct 2026</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Research Assistant</h3>
+              <p class="entry-org">Faculty of Information Technology, Monash University</p>
+              <p>
+                Casual appointment under Dr Xiaoning Du at the
+                <a href="http://monash.edu/it" target="_blank" rel="noopener">Faculty of Information Technology</a>,
+                <a href="https://www.monash.edu/" target="_blank" rel="noopener">Monash University</a>, working on
+                research and development tasks.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Apr 2025 – Dec 2025 <span class="entry-note">On leave now</span></p>
+            <div class="entry-body">
+              <h3 class="entry-title">Assistant Professor</h3>
+              <p class="entry-org">Department of CSE, BUET</p>
+              <p>
+                Worked as an <a href="https://cse.buet.ac.bd/faculty/faculty_detail/mdashraful" target="_blank"
+                  rel="noopener">Assistant Professor</a> at the Department of
+                <a href="https://cse.buet.ac.bd" target="_blank" rel="noopener">Computer Science and Engineering
+                  (CSE)</a>, <a href="https://buet.ac.bd" target="_blank" rel="noopener">Bangladesh University of
+                  Engineering and Technology (BUET)</a>.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Sep 2022 – Dec 2025</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Contributor</h3>
+              <p class="entry-org">Integrated Educational Information Management System (IEIMS)</p>
+              <p>
+                Contributed to the development of mission-critical components of IEIMS, a nationwide education
+                information system for the Ministry of Education, Bangladesh, as part of the CSE, BUET team.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Nov 2022 – Apr 2025</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Lecturer</h3>
+              <p class="entry-org">Department of CSE, BUET</p>
+              <p>
+                Worked as a <a href="https://cse.buet.ac.bd/faculty/faculty_detail/mdashraful" target="_blank"
+                  rel="noopener">Lecturer</a> at the Department of
+                <a href="https://cse.buet.ac.bd" target="_blank" rel="noopener">Computer Science and Engineering
+                  (CSE)</a>, <a href="https://buet.ac.bd" target="_blank" rel="noopener">Bangladesh University of
+                  Engineering and Technology (BUET)</a>.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Aug 2024 – Feb 2025</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Research Assistant</h3>
+              <p class="entry-org">Qatar Computing Research Institute (QCRI)</p>
+              <p>
+                Worked as a part-time remote research assistant at the
+                <a href="https://www.hbku.edu.qa/en/qcri" target="_blank" rel="noopener">Qatar Computing Research
+                  Institute (QCRI)</a>.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Nov 2022 – Dec 2024</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Lead Trainer</h3>
+              <p class="entry-org">Bangladesh-Korea Information Access Center, Department of CSE, BUET</p>
+              <p>
+                Delivered professional training on Oracle and MS SQL Server, and designed courses on Generative AI
+                and Machine Learning with Python.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Aug 2022 – Oct 2022</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Part-time Lecturer</h3>
+              <p class="entry-org">Department of CSE, BUET</p>
+              <p>
+                Worked as a part-time Lecturer at the Department of
+                <a href="https://cse.buet.ac.bd" target="_blank" rel="noopener">Computer Science and Engineering
+                  (CSE)</a>, <a href="https://buet.ac.bd" target="_blank" rel="noopener">Bangladesh University of
+                  Engineering and Technology (BUET)</a>.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">May 2022 – Aug 2022</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Research Assistant</h3>
+              <p class="entry-org">Department of CSE, UIU</p>
+              <p>
+                Served as a full-time Research Assistant on the Diabetes Research Project at
+                <a href="https://www.uiu.ac.bd/" target="_blank" rel="noopener">United International University
+                  (UIU)</a>.
+              </p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Aug 2020 – Apr 2022</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Freelance Software Developer</h3>
+              <p class="entry-org">Upwork</p>
+              <p>
+                Completed around 52 client software projects, gathering requirements and delivering working
+                solutions to specification, including database back-ends and application logic for client systems.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 class="section-title" id="education-title">Education</h2>
+
+        <ol class="timeline">
+          <li class="entry">
+            <p class="entry-date">Dec 2025 – Present</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Doctor of Philosophy (PhD)</h3>
+              <p class="entry-org">Faculty of Information Technology, Monash University</p>
+              <p>Research: improving the performance of multi-turn coding agents.</p>
+              <ul class="facts">
+                <li><span>Status</span> Ongoing</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Jun 2022 – Jan 2025</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Master of Science (MSc in Engineering)</h3>
+              <p class="entry-org">Computer Science and Engineering (CSE), Bangladesh University of Engineering and
+                Technology (BUET)</p>
+              <ul class="facts">
+                <li><span>CGPA</span> 3.92/4.00</li>
+                <li><span>WAM</span> 98.24%</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Feb 2017 – May 2022</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Bachelor of Science (BSc in Engineering)</h3>
+              <p class="entry-org">Computer Science and Engineering (CSE), Bangladesh University of Engineering and
+                Technology (BUET)</p>
+              <ul class="facts">
+                <li><span>CGPA</span> 3.98/4.00</li>
+                <li><span>WAM</span> 98.32%</li>
+              </ul>
+              <p class="entry-highlight">Ranked second position out of 120 in the CSE Department</p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">May 2014 – Dec 2016</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Higher Secondary Certificate (HSC)</h3>
+              <p class="entry-org">Science Group, Govt. Azizul Haque College, Bogura, Bangladesh</p>
+              <ul class="facts">
+                <li><span>GPA</span> 5.00/5.00</li>
+                <li><span>WAM</span> 100.00%</li>
+              </ul>
+              <p class="entry-highlight">Ranked 26<sup>th</sup> position out of 80,000+ students</p>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry-date">Jan 2012 – Apr 2014</p>
+            <div class="entry-body">
+              <h3 class="entry-title">Secondary School Certificate (SSC)</h3>
+              <p class="entry-org">Science Group, Karatoa Multimedia School and College, Bogura, Bangladesh</p>
+              <ul class="facts">
+                <li><span>GPA</span> 5.00/5.00</li>
+                <li><span>WAM</span> 100.00%</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="services" aria-labelledby="services-title">
+        <h2 class="section-title" id="services-title">Professional Services <small>Selected</small></h2>
+
+        <h3 class="group-title">Consultation Roles</h3>
+        <ul class="bullets">
+          <li>Participated as a member of the CSE, BUET team for XI College Admission Processes in 2023, 2024, and
+            2025.</li>
+          <li>Participated as a member of the CSE, BUET team for Medical Admission Processing in 2024 and 2025.</li>
+          <li>Served as a team member of the CSE, BUET for the Nursing Admission Processing in 2023, 2024, and 2025.
+          </li>
+          <li>Worked as a team member in the CSE, BUET group for the BSMMU Employee Recruitment Test 2023.</li>
+          <li>Involved as a member of the CSE, BUET team for conducting the Admission Test of the proposed Dhaka
+            Central University in 2025.</li>
+          <li>Contributed as a team member in the CSE, BUET group for Admission Tests of UGC, DMTCL, and Homeopathy
+            programs in 2025.</li>
+          <li>Involved in quantifying touch interactions on a touchpad intended to measure the timing of swimmers, as
+            part of the CSE, BUET team. <a href="https://dl.acm.org/doi/10.1145/3629188.3629194" target="_blank"
+              rel="noopener">Link</a></li>
+          <li>Collaborated on the creation of learning materials for Python Programming as a member of the CSE, BUET
+            team. <a href="https://www.skilldevbd.com/#" target="_blank" rel="noopener">Link</a></li>
+        </ul>
+
+        <h3 class="group-title">Reviewing and Coaching</h3>
+        <ul class="bullets">
+          <li><b>Reviewer</b> for WISE 2023: 24th International Conference on Web Information Systems Engineering,
+            Melbourne, Australia.</li>
+          <li><b>Coach</b> for BUET teams participating in the International Collegiate Programming Contest (2022,
+            2023, 2024).</li>
+        </ul>
+      </section>
+
+      <section id="courses" aria-labelledby="courses-title">
+        <h2 class="section-title" id="courses-title">Teaching Experience <small>Selected</small></h2>
+
+        <h3 class="group-title">Courses at the Department of CSE, BUET</h3>
+        <ul class="course-grid">
+          <li><span class="code">CSE 451</span> Computer Networks</li>
+          <li><span class="code">CSE 452</span> Computer Networks Lab</li>
+          <li><span class="code">CSE 101</span> Structured Programming</li>
+          <li><span class="code">CSE 102</span> Structured Programming Lab</li>
+          <li><span class="code">CSE 322</span> Computer Networks Lab</li>
+          <li><span class="code">CSE 406</span> Computer Security Lab</li>
+          <li><span class="code">CSE 216</span> Database Lab</li>
+          <li><span class="code">CSE 208</span> Data Structures and Algorithms II Lab</li>
+          <li><span class="code">CSE 308</span> Software Engineering Lab</li>
+          <li><span class="code">CSE 408</span> Software Development Lab</li>
+          <li><span class="code">CSE 108</span> Object-Oriented Programming Lab</li>
+          <li><span class="code">CSE 109</span> Computer Programming</li>
+        </ul>
+
+        <h3 class="group-title">Training Courses at Bangladesh-Korea Information Access Center, Department of CSE,
+          BUET</h3>
+        <ul class="chips">
+          <li>Generative AI</li>
+          <li>Introduction to Machine Learning with Python</li>
+          <li>Introduction to Python</li>
+          <li>Python Bootcamp for Beginners</li>
+          <li>Python for Beginners</li>
+          <li>Oracle Database Management and Administration</li>
+          <li>MS SQL Server Database Management and Administration</li>
+        </ul>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+
+        <dl class="skill-list">
+          <div>
+            <dt>Programming Languages</dt>
+            <dd>
+              <ul class="chips">
+                <li>Python</li>
+                <li>C</li>
+                <li>C++</li>
+                <li>Java</li>
+                <li>C#</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>PHP</li>
+                <li>Assembly</li>
+                <li>LaTeX</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Web Development</dt>
+            <dd>
+              <ul class="chips">
+                <li>Node.js</li>
+                <li>React.js</li>
+                <li>Vue.js</li>
+                <li>REST APIs</li>
+                <li>Full-stack web applications</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>AI and Machine Learning</dt>
+            <dd>
+              <ul class="chips">
+                <li>PyTorch</li>
+                <li>Keras</li>
+                <li>TensorFlow</li>
+                <li>LLM agents</li>
+                <li>Multi-agent code generation</li>
+                <li>Automated testing</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Databases</dt>
+            <dd>
+              <ul class="chips">
+                <li>Oracle</li>
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+                <li>MS SQL Server</li>
+                <li>MongoDB</li>
+                <li>Schema design</li>
+                <li>Stored procedures and triggers</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Tools and Practice</dt>
+            <dd>
+              <ul class="chips">
+                <li>Git and GitHub</li>
+                <li>Docker</li>
+                <li>Testing and debugging</li>
+                <li>Code review</li>
+                <li>Software engineering processes</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Embedded Systems</dt>
+            <dd>
+              <ul class="chips">
+                <li>Arduino</li>
+                <li>ESP</li>
+                <li>ATMega32</li>
+                <li>Micro-controllers and networking chips</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Communication</dt>
+            <dd>
+              <ul class="chips">
+                <li>Bangla</li>
+                <li>English</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="awards" aria-labelledby="awards-title">
+        <h2 class="section-title" id="awards-title">Honors and Awards</h2>
+        <ul class="award-list">
+          <li>
+            <b>University Award</b>
+            <span>Academic Excellence (2017-2020)</span>
+          </li>
+          <li>
+            <b>Dean's List</b>
+            <span>Academic Excellence Award at all levels</span>
+          </li>
+          <li>
+            <b>BUET Entrance Exam 2016</b>
+            <span>Third Place among 12,000+ candidates</span>
+          </li>
+          <li>
+            <b>Rajshahi Education Board H.S.C.</b>
+            <span>Ranked 26<sup>th</sup> among 80,000+ candidates</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <p>Feel free to contact me for any queries or collaborations.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:md.islam5@monash.edu">md.islam5@monash.edu</a></li>
+          <li><a href="mailto:mdashrafulpramanic@gmail.com">mdashrafulpramanic@gmail.com</a></li>
+          <li><a href="mailto:mdashraful@cse.buet.ac.bd">mdashraful@cse.buet.ac.bd</a></li>
+        </ul>
+        <p class="contact-links">
+          <a class="btn" href="https://scholar.google.com/citations?hl=en&user=d-c4KOgAAAAJ" target="_blank"
+            rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://github.com/Md-Ashraful-Pramanik" target="_blank" rel="noopener">GitHub <span
+              aria-hidden="true">↗</span></a>
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        <p>© 2026 Md. Ashraful Islam</p>
+        <a href="#page-top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
+
+    </main>
   </div>
 
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/resume.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>
